@@ -17,7 +17,7 @@
 ```javascript
 {
 "name" : "",
-"uid" : -1,
+"uid" : num,
 "avatar" : "",
 "space" : "",
 "top_comments" : [],
