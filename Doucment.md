@@ -9,16 +9,7 @@
 "url" : "",
 "keywords" : [],
 "time" : $now(),
-"replies" : []
-}
-```
-
-### reply
-```javascript
-{
-"name" : "",
-"uid" : -1,
-"comment" : comment,
+"comments" : []
 }
 ```
 
@@ -38,6 +29,8 @@
 
 ### comment
 ```
+"uid": num,
+"avid" : num,
 "content" : "",
 "time" : $now(),
 "like" : 0,
