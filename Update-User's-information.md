@@ -15,7 +15,7 @@ WHERE
 ORDER BY
 	comment.like,
 	DESC,
-	Limit X;
+Limit X;
 ```
 ### favorite tags
 ```sql
