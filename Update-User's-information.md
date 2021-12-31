@@ -31,7 +31,7 @@ WHERE
 GROUP BY
 	video.keywords;
 ```
-### favorite_vup
+### favorite vup
 ```sql
 SELECT
 	video.author,
