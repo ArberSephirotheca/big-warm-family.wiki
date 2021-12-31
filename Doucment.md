@@ -32,6 +32,6 @@
 "uid": num,
 "avid" : num,
 "content" : "",
-"time" : $now(),
+"date" : $now(),
 "like" : 0,
 ```
