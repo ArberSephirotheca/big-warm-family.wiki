@@ -5,7 +5,7 @@
 {
 "avid" : num,
 "title" : "",
-"author_uid" : num,
+"author" :"",
 "url" : "",
 "keywords" : [],
 "time" : $now(),
