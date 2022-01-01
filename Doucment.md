@@ -9,7 +9,6 @@
 "url" : "",
 "keywords" : [],
 "time" : $now(),
-"comments" : []
 }
 ```
 
