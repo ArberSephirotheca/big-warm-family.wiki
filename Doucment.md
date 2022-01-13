@@ -22,7 +22,17 @@
 "top_comments" : [],
 "favorite_tags" : [],
 "favorite_vup" : [],
+}
+```
 
+### vup
+```javascript
+{
+"name" : "",
+"uid" : num,
+"avatar" : "",
+"space" : "",
+"videos":[],
 }
 ```
 
