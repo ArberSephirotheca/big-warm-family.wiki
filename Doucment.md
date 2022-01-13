@@ -32,7 +32,6 @@
 "uid" : num,
 "avatar" : "",
 "space" : "",
-"videos":[],
 }
 ```
 
